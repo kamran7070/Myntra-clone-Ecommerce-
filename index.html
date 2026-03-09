@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Myntra - Online Shopping for Fashion & Lifestyle</title>
+  <link rel="icon" href="https://constant.myntassets.com/web/assets/img/icon-myntra.png" type="image/png"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     TOP ANNOUNCEMENT BAR
+═══════════════════════════════════════ -->
+<div class="announcement-bar" id="announcementBar">
+  <div class="announcement-track">
+    <span>🚚 FREE Delivery above ₹799</span>
+    <span>|</span>
+    <span>💯 100% Authentic Products</span>
+    <span>|</span>
+    <span>🔄 Easy 30-Day Returns</span>
+    <span>|</span>
+    <span>💳 Cash on Delivery Available</span>
+    <span>|</span>
+    <span>🚚 FREE Delivery above ₹799</span>
+    <span>|</span>
+    <span>💯 100% Authentic Products</span>
+    <span>|</span>
+    <span>🔄 Easy 30-Day Returns</span>
+    <span>|</span>
+    <span>💳 Cash on Delivery Available</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     STICKY NAVBAR
+═══════════════════════════════════════ -->
+<nav class="myntra-navbar" id="mainNav">
+  <div class="nav-inner">
+
+    <!-- Logo -->
+    <div class="nav-logo" onclick="showPage('home')">
+      <svg width="58" height="20" viewBox="0 0 58 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text x="0" y="18" font-family="'Playfair Display',serif" font-size="20" font-weight="700" fill="#FF3F6C">myntra</text>
+      </svg>
+    </div>
+
+    <!-- Category Nav Links -->
+    <div class="nav-links" id="navLinks">
+      <div class="nav-item dropdown-parent" data-cat="men">
+        <span onclick="showPage('products','Men')">MEN</span>
+        <div class="mega-dropdown" id="dd-men">
+          <div class="mega-col">
+            <div class="mega-heading">TOP WEAR</div>
+            <a onclick="showPage('products','Men')">T-Shirts</a>
+            <a onclick="showPage('products','Men')">Casual Shirts</a>
+            <a onclick="showPage('products','Men')">Formal Shirts</a>
+            <a onclick="showPage('products','Men')">Sweatshirts</a>
+            <a onclick="showPage('products','Men')">Sweaters</a>
+            <a onclick="showPage('products','Men')">Jackets</a>
+            <a onclick="showPage('products','Men')">Blazers & Coats</a>
+            <a onclick="showPage('products','Men')">Suits</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">BOTTOM WEAR</div>
+            <a onclick="showPage('products','Men')">Jeans</a>
+            <a onclick="showPage('products','Men')">Casual Trousers</a>
+            <a onclick="showPage('products','Men')">Formal Trousers</a>
+            <a onclick="showPage('products','Men')">Shorts</a>
+            <a onclick="showPage('products','Men')">Track Pants</a>
+            <a onclick="showPage('products','Men')">Joggers</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">FOOTWEAR</div>
+            <a onclick="showPage('products','Men')">Casual Shoes</a>
+            <a onclick="showPage('products','Men')">Sports Shoes</a>
+            <a onclick="showPage('products','Men')">Formal Shoes</a>
+            <a onclick="showPage('products','Men')">Sneakers</a>
+            <a onclick="showPage('products','Men')">Sandals</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">TOP BRANDS</div>
+            <a onclick="showPage('products','Men')">Nike</a>
+            <a onclick="showPage('products','Men')">Adidas</a>
+            <a onclick="showPage('products','Men')">Levi's</a>
+            <a onclick="showPage('products','Men')">H&M</a>
+            <a onclick="showPage('products','Men')">Puma</a>
+            <a onclick="showPage('products','Men')">Roadster</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item dropdown-parent" data-cat="women">
+        <span onclick="showPage('products','Women')">WOMEN</span>
+        <div class="mega-dropdown" id="dd-women">
+          <div class="mega-col">
+            <div class="mega-heading">INDIAN WEAR</div>
+            <a onclick="showPage('products','Women')">Kurtas & Suits</a>
+            <a onclick="showPage('products','Women')">Kurtis</a>
+            <a onclick="showPage('products','Women')">Sarees</a>
+            <a onclick="showPage('products','Women')">Lehengas</a>
+            <a onclick="showPage('products','Women')">Salwar Suits</a>
+            <a onclick="showPage('products','Women')">Dupattas</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">WESTERN WEAR</div>
+            <a onclick="showPage('products','Women')">Dresses</a>
+            <a onclick="showPage('products','Women')">Tops</a>
+            <a onclick="showPage('products','Women')">T-Shirts</a>
+            <a onclick="showPage('products','Women')">Jeans</a>
+            <a onclick="showPage('products','Women')">Trousers</a>
+            <a onclick="showPage('products','Women')">Shorts</a>
+            <a onclick="showPage('products','Women')">Co-Ords</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">FOOTWEAR</div>
+            <a onclick="showPage('products','Women')">Heels</a>
+            <a onclick="showPage('products','Women')">Flats</a>
+            <a onclick="showPage('products','Women')">Sneakers</a>
+            <a onclick="showPage('products','Women')">Boots</a>
+            <a onclick="showPage('products','Women')">Sandals</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">TOP BRANDS</div>
+            <a onclick="showPage('products','Women')">Zara</a>
+            <a onclick="showPage('products','Women')">H&M</a>
+            <a onclick="showPage('products','Women')">Biba</a>
+            <a onclick="showPage('products','Women')">W</a>
+            <a onclick="showPage('products','Women')">Mango</a>
+            <a onclick="showPage('products','Women')">Vero Moda</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item dropdown-parent" data-cat="kids">
+        <span onclick="showPage('products','Kids')">KIDS</span>
+        <div class="mega-dropdown" id="dd-kids">
+          <div class="mega-col">
+            <div class="mega-heading">BOYS</div>
+            <a onclick="showPage('products','Kids')">T-Shirts</a>
+            <a onclick="showPage('products','Kids')">Shirts</a>
+            <a onclick="showPage('products','Kids')">Shorts</a>
+            <a onclick="showPage('products','Kids')">Jeans</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">GIRLS</div>
+            <a onclick="showPage('products','Kids')">Dresses</a>
+            <a onclick="showPage('products','Kids')">Tops</a>
+            <a onclick="showPage('products','Kids')">Jeans</a>
+            <a onclick="showPage('products','Kids')">Skirts</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">FOOTWEAR</div>
+            <a onclick="showPage('products','Kids')">Casual Shoes</a>
+            <a onclick="showPage('products','Kids')">School Shoes</a>
+            <a onclick="showPage('products','Kids')">Sandals</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item dropdown-parent" data-cat="home">
+        <span onclick="showPage('products','Home')">HOME & LIVING</span>
+        <div class="mega-dropdown" id="dd-home">
+          <div class="mega-col">
+            <div class="mega-heading">BED & BATH</div>
+            <a onclick="showPage('products','Home')">Bed Sheets</a>
+            <a onclick="showPage('products','Home')">Comforters</a>
+            <a onclick="showPage('products','Home')">Towels</a>
+            <a onclick="showPage('products','Home')">Pillows</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">HOME DECOR</div>
+            <a onclick="showPage('products','Home')">Curtains</a>
+            <a onclick="showPage('products','Home')">Wall Art</a>
+            <a onclick="showPage('products','Home')">Frames</a>
+            <a onclick="showPage('products','Home')">Clocks</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item dropdown-parent" data-cat="beauty">
+        <span onclick="showPage('products','Beauty')">BEAUTY</span>
+        <div class="mega-dropdown" id="dd-beauty">
+          <div class="mega-col">
+            <div class="mega-heading">MAKEUP</div>
+            <a onclick="showPage('products','Beauty')">Lipstick</a>
+            <a onclick="showPage('products','Beauty')">Foundation</a>
+            <a onclick="showPage('products','Beauty')">Mascara</a>
+            <a onclick="showPage('products','Beauty')">Eye Shadow</a>
+          </div>
+          <div class="mega-col">
+            <div class="mega-heading">SKINCARE</div>
+            <a onclick="showPage('products','Beauty')">Moisturizer</a>
+            <a onclick="showPage('products','Beauty')">Serum</a>
+            <a onclick="showPage('products','Beauty')">Sunscreen</a>
+            <a onclick="showPage('products','Beauty')">Face Wash</a>
+          </div>
+        </div>
+      </div>
+      <div class="nav-item" data-cat="studio">
+        <span onclick="showPage('products','All')">STUDIO <sup class="new-tag">NEW</sup></span>
+      </div>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="nav-search">
+      <i class="fa fa-search"></i>
+      <input type="text" id="searchInput" placeholder="Search for products, brands and more" oninput="handleSearch()" onkeydown="if(event.key==='Enter') doSearch()"/>
+      <div class="search-suggestions" id="searchSuggestions"></div>
+    </div>
+
+    <!-- Right Actions -->
+    <div class="nav-actions">
+      <div class="nav-action" onclick="showLoginModal()">
+        <i class="fa fa-user"></i>
+        <span>Profile</span>
+      </div>
+      <div class="nav-action" onclick="showPage('wishlist')">
+        <i class="fa-regular fa-heart"></i>
+        <span>Wishlist</span>
+        <div class="action-badge" id="wishBadge" style="display:none">0</div>
+      </div>
+      <div class="nav-action" onclick="openCart()">
+        <i class="fa fa-shopping-bag"></i>
+        <span>Bag</span>
+        <div class="action-badge" id="cartBadge" style="display:none">0</div>
+      </div>
+    </div>
+
+    <!-- Mobile hamburger -->
+    <div class="mobile-menu-btn" onclick="toggleMobileNav()">
+      <i class="fa fa-bars"></i>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════
+     CART OVERLAY + DRAWER
+═══════════════════════════════════════ -->
+<div class="cart-backdrop" id="cartBackdrop" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h5>MY BAG <span id="cartItemCount"></span></h5>
+    <button class="cart-close-btn" onclick="closeCart()">✕</button>
+  </div>
+  <div class="cart-free-delivery" id="cartFreeDelivery" style="display:none">
+    <i class="fa fa-truck"></i> Yay! You get FREE delivery on this order 🎉
+  </div>
+  <div class="cart-body" id="cartBody">
+    <!-- Cart items injected by JS -->
+  </div>
+  <div class="cart-footer" id="cartFooter" style="display:none">
+    <div class="price-row"><span>Bag MRP</span><span id="cfMRP"></span></div>
+    <div class="price-row discount"><span>Discount on MRP</span><span id="cfDiscount"></span></div>
+    <div class="price-row"><span>Coupon Discount</span><span class="apply-link">Apply Coupon</span></div>
+    <div class="price-row"><span>Platform Fee</span><span>₹20</span></div>
+    <div class="price-row"><span>Shipping Fee</span><span id="cfShipping"></span></div>
+    <div class="price-row total-row"><span>Total Amount</span><span id="cfTotal"></span></div>
+    <button class="btn-place-order" onclick="placeOrder()">PLACE ORDER</button>
+    <div class="safe-text"><i class="fa fa-shield-halved"></i> 100% SECURE PAYMENTS</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     LOGIN MODAL
+═══════════════════════════════════════ -->
+<div class="modal-backdrop-custom" id="loginBackdrop" onclick="closeLoginModal()"></div>
+<div class="login-modal" id="loginModal">
+  <button class="login-close" onclick="closeLoginModal()">✕</button>
+  <div class="login-left">
+    <h2>Login</h2>
+    <p>Get access to your Orders, Wishlist and Recommendations</p>
+    <img src="https://constant.myntassets.com/web/assets/img/login_image.png" alt="login" onerror="this.style.display='none'"/>
+  </div>
+  <div class="login-right">
+    <div class="login-form">
+      <input type="text" placeholder="Enter Email/Mobile number" class="login-input"/>
+      <p class="login-terms">By continuing, I agree to the <a>Terms of Use</a> & <a>Privacy Policy</a></p>
+      <button class="btn-login" onclick="fakeLogin()">CONTINUE</button>
+      <div class="login-divider"><span>OR</span></div>
+      <button class="btn-social"><i class="fab fa-google"></i> Login with Google</button>
+      <button class="btn-social"><i class="fab fa-facebook"></i> Login with Facebook</button>
+      <p class="new-acc">New to Myntra? <a>Create account</a></p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     TOAST NOTIFICATION
+═══════════════════════════════════════ -->
+<div id="toastContainer"></div>
+
+<!-- ═══════════════════════════════════════
+     PAGE: HOME
+═══════════════════════════════════════ -->
+<div id="page-home" class="page-section">
+
+  <!-- Hero Carousel -->
+  <div class="hero-carousel" id="heroCarousel">
+    <div class="hero-track" id="heroTrack">
+
+      <div class="hero-slide slide-1">
+        <div class="slide-content">
+          <div class="slide-eyebrow">End of Season Sale</div>
+          <div class="slide-title">FLAT 50-80% OFF</div>
+          <div class="slide-subtitle">On Top Fashion Brands</div>
+          <div class="slide-offer">🔥 MIN. 50% OFF on 5 Lakh+ styles</div>
+          <div class="slide-btns">
+            <button class="slide-btn-primary" onclick="showPage('products','Men')">SHOP MEN</button>
+            <button class="slide-btn-secondary" onclick="showPage('products','Women')">SHOP WOMEN</button>
+          </div>
+        </div>
+        <div class="slide-img-area">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=700&h=460&fit=crop" alt=""/>
+        </div>
+      </div>
+
+      <div class="hero-slide slide-2">
+        <div class="slide-content">
+          <div class="slide-eyebrow">New Collection</div>
+          <div class="slide-title">SUMMER 2024</div>
+          <div class="slide-subtitle">Freshest Styles Just Dropped</div>
+          <div class="slide-offer">🌟 Upto 60% OFF on New Arrivals</div>
+          <div class="slide-btns">
+            <button class="slide-btn-primary" onclick="showPage('products','Women')">SHOP WOMEN</button>
+            <button class="slide-btn-secondary" onclick="showPage('products','Men')">SHOP MEN</button>
+          </div>
+        </div>
+        <div class="slide-img-area">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700&h=460&fit=crop" alt=""/>
+        </div>
+      </div>
+
+      <div class="hero-slide slide-3">
+        <div class="slide-content">
+          <div class="slide-eyebrow">Sports & Fitness</div>
+          <div class="slide-title">MOVE IN STYLE</div>
+          <div class="slide-subtitle">Premium Activewear for Champions</div>
+          <div class="slide-offer">💪 Upto 60% OFF on Sportswear</div>
+          <div class="slide-btns">
+            <button class="slide-btn-primary" onclick="showPage('products','Sports')">SHOP SPORTS</button>
+            <button class="slide-btn-secondary" onclick="showPage('products','Men')">SHOP MEN</button>
+          </div>
+        </div>
+        <div class="slide-img-area">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700&h=460&fit=crop" alt=""/>
+        </div>
+      </div>
+
+      <div class="hero-slide slide-4">
+        <div class="slide-content">
+          <div class="slide-eyebrow">Festive Wear</div>
+          <div class="slide-title">CELEBRATE IN STYLE</div>
+          <div class="slide-subtitle">Ethnic & Fusion for Every Occasion</div>
+          <div class="slide-offer">🎉 New Festive Drops Every Week</div>
+          <div class="slide-btns">
+            <button class="slide-btn-primary" onclick="showPage('products','Women')">SHOP ETHNIC</button>
+            <button class="slide-btn-secondary" onclick="showPage('products','Men')">EXPLORE</button>
+          </div>
+        </div>
+        <div class="slide-img-area">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=700&h=460&fit=crop" alt=""/>
+        </div>
+      </div>
+
+    </div><!-- /hero-track -->
+
+    <!-- Carousel Controls -->
+    <button class="carousel-btn carousel-prev" id="heroPrev" onclick="moveSlide(-1)"><i class="fa fa-chevron-left"></i></button>
+    <button class="carousel-btn carousel-next" id="heroNext" onclick="moveSlide(1)"><i class="fa fa-chevron-right"></i></button>
+
+    <!-- Dot Indicators -->
+    <div class="carousel-dots" id="carouselDots">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+      <span class="dot" onclick="goToSlide(3)"></span>
+    </div>
+  </div><!-- /hero-carousel -->
+
+  <!-- ── CATEGORY CHIPS ── -->
+  <section class="section-pad">
+    <div class="container-fluid px-4">
+      <div class="section-header">
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-sub">Find exactly what you're looking for</p>
+      </div>
+      <div class="cat-chips-row">
+        <div class="cat-chip" onclick="showPage('products','Men')"><div class="cat-chip-icon">👔</div><span>Men</span></div>
+        <div class="cat-chip" onclick="showPage('products','Women')"><div class="cat-chip-icon">👗</div><span>Women</span></div>
+        <div class="cat-chip" onclick="showPage('products','Kids')"><div class="cat-chip-icon">🧒</div><span>Kids</span></div>
+        <div class="cat-chip" onclick="showPage('products','Home')"><div class="cat-chip-icon">🏠</div><span>Home</span></div>
+        <div class="cat-chip" onclick="showPage('products','Beauty')"><div class="cat-chip-icon">💄</div><span>Beauty</span></div>
+        <div class="cat-chip" onclick="showPage('products','Sports')"><div class="cat-chip-icon">⚽</div><span>Sports</span></div>
+        <div class="cat-chip" onclick="showPage('products','Women')"><div class="cat-chip-icon">👘</div><span>Ethnic</span></div>
+        <div class="cat-chip" onclick="showPage('products','Women')"><div class="cat-chip-icon">👜</div><span>Bags</span></div>
+        <div class="cat-chip" onclick="showPage('products','Men')"><div class="cat-chip-icon">👟</div><span>Footwear</span></div>
+        <div class="cat-chip" onclick="showPage('products','Beauty')"><div class="cat-chip-icon">⌚</div><span>Watches</span></div>
+        <div class="cat-chip" onclick="showPage('products','All')"><div class="cat-chip-icon">💎</div><span>Luxury</span></div>
+        <div class="cat-chip" onclick="showPage('products','All')"><div class="cat-chip-icon">🧴</div><span>Grooming</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── BRAND STRIP ── -->
+  <div class="brand-strip-wrap">
+    <div class="brand-marquee">
+      <div class="brand-track" id="brandTrack">
+        <span>H&M</span><span>Zara</span><span>Levi's</span><span>Nike</span><span>Adidas</span><span>Mango</span><span>Forever 21</span><span>Roadster</span><span>Puma</span><span>Biba</span><span>W</span><span>Fabindia</span><span>Louis Philippe</span><span>Arrow</span><span>Allen Solly</span><span>Jack & Jones</span><span>Only</span><span>Vero Moda</span><span>U.S. Polo</span><span>Fossil</span>
+        <!-- Duplicate for seamless loop -->
+        <span>H&M</span><span>Zara</span><span>Levi's</span><span>Nike</span><span>Adidas</span><span>Mango</span><span>Forever 21</span><span>Roadster</span><span>Puma</span><span>Biba</span><span>W</span><span>Fabindia</span><span>Louis Philippe</span><span>Arrow</span><span>Allen Solly</span><span>Jack & Jones</span><span>Only</span><span>Vero Moda</span><span>U.S. Polo</span><span>Fossil</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── DEALS SECTION ── -->
+  <section class="section-pad" id="dealsSection">
+    <div class="container-fluid px-4">
+      <div class="section-header d-flex justify-content-between align-items-center">
+        <div>
+          <h2 class="section-title">🔥 Today's Best Deals</h2>
+          <p class="section-sub">Limited time offers you don't want to miss</p>
+        </div>
+        <button class="btn-view-all" onclick="showPage('products','All')">VIEW ALL</button>
+      </div>
+      <div class="row g-3" id="dealsGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROMOTIONAL BANNERS ── -->
+  <section class="section-pad" style="background:#f9f9f9;">
+    <div class="container-fluid px-4">
+      <h2 class="section-title mb-3">Curated for You</h2>
+      <div class="promo-grid">
+        <div class="promo-card promo-1" onclick="showPage('products','Women')">
+          <div class="promo-inner">
+            <div class="promo-eyebrow">Trending Now</div>
+            <div class="promo-title">Street Style Looks</div>
+            <div class="promo-cta">Explore →</div>
+          </div>
+        </div>
+        <div class="promo-card promo-2" onclick="showPage('products','All')">
+          <div class="promo-inner">
+            <div class="promo-eyebrow">Bestsellers</div>
+            <div class="promo-title">Under ₹999</div>
+            <div class="promo-cta">Shop Now →</div>
+          </div>
+        </div>
+        <div class="promo-card promo-3" onclick="showPage('products','Men')">
+          <div class="promo-inner">
+            <div class="promo-eyebrow">New In</div>
+            <div class="promo-title">Men's Essentials</div>
+            <div class="promo-cta">View Looks →</div>
+          </div>
+        </div>
+        <div class="promo-card promo-4" onclick="showPage('products','Women')">
+          <div class="promo-inner">
+            <div class="promo-eyebrow">Festive Picks</div>
+            <div class="promo-title">Ethnic Wear</div>
+            <div class="promo-cta">Discover →</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NEW ARRIVALS ── -->
+  <section class="section-pad">
+    <div class="container-fluid px-4">
+      <div class="section-header d-flex justify-content-between align-items-center">
+        <div>
+          <h2 class="section-title">✨ New Arrivals</h2>
+          <p class="section-sub">Fresh drops this week</p>
+        </div>
+        <button class="btn-view-all" onclick="showPage('products','All')">VIEW ALL</button>
+      </div>
+      <div class="row g-3" id="newArrivalsGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TOP BRANDS ── -->
+  <section class="section-pad" style="background:#f9f9f9;">
+    <div class="container-fluid px-4">
+      <h2 class="section-title mb-3">Top Brands</h2>
+      <div class="top-brands-grid">
+        <div class="brand-card" onclick="showPage('products','All')"><span>Nike</span></div>
+        <div class="brand-card" onclick="showPage('products','All')"><span>H&M</span></div>
+        <div class="brand-card" onclick="showPage('products','All')"><span>Levi's</span></div>
+        <div class="brand-card" onclick="showPage('products','All')"><span>Zara</span></div>
+        <div class="brand-card" onclick="showPage('products','All')"><span>Adidas</span></div>
+        <div class="brand-card" onclick="showPage('products','All')"><span>Puma</span></div>
+        <div class="brand-card" onclick="showPage('products','All')"><span>Biba</span></div>
+        <div class="brand-card" onclick="showPage('products','All')"><span>Mango</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHY MYNTRA ── -->
+  <section class="section-pad">
+    <div class="container-fluid px-4">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3">
+          <div class="why-card"><i class="fa fa-truck"></i><h6>Free Delivery</h6><p>On orders above ₹799</p></div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="why-card"><i class="fa fa-rotate-left"></i><h6>Easy Returns</h6><p>30-day hassle free returns</p></div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="why-card"><i class="fa fa-shield-halved"></i><h6>100% Authentic</h6><p>Genuine products only</p></div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="why-card"><i class="fa fa-credit-card"></i><h6>Secure Payment</h6><p>100% secure checkout</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-home -->
+
+<!-- ═══════════════════════════════════════
+     PAGE: PRODUCTS
+═══════════════════════════════════════ -->
+<div id="page-products" class="page-section" style="display:none">
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb-bar">
+    <span onclick="showPage('home')" style="cursor:pointer">Home</span>
+    <i class="fa fa-chevron-right" style="font-size:10px;margin:0 6px;"></i>
+    <span id="breadcrumbCat">All Products</span>
+    <span id="breadcrumbSearch"></span>
+  </div>
+
+  <div class="container-fluid px-4">
+    <div class="row">
+
+      <!-- Filter Sidebar -->
+      <div class="col-md-3 col-lg-2" id="filterCol">
+        <div class="filter-panel" id="filterPanel">
+          <div class="filter-panel-header">
+            <span>FILTERS</span>
+            <button onclick="clearAllFilters()">CLEAR ALL</button>
+          </div>
+
+          <!-- Categories -->
+          <div class="filter-section">
+            <div class="filter-title" onclick="toggleFilter(this)">
+              CATEGORIES <i class="fa fa-chevron-up"></i>
+            </div>
+            <div class="filter-body" id="filterCategories">
+              <label class="filter-check"><input type="checkbox" value="Men" onchange="applyFilters()"/> Men</label>
+              <label class="filter-check"><input type="checkbox" value="Women" onchange="applyFilters()"/> Women</label>
+              <label class="filter-check"><input type="checkbox" value="Kids" onchange="applyFilters()"/> Kids</label>
+              <label class="filter-check"><input type="checkbox" value="Sports" onchange="applyFilters()"/> Sports</label>
+              <label class="filter-check"><input type="checkbox" value="Beauty" onchange="applyFilters()"/> Beauty</label>
+              <label class="filter-check"><input type="checkbox" value="Home" onchange="applyFilters()"/> Home</label>
+            </div>
+          </div>
+
+          <!-- Price Range -->
+          <div class="filter-section">
+            <div class="filter-title" onclick="toggleFilter(this)">
+              PRICE RANGE <i class="fa fa-chevron-up"></i>
+            </div>
+            <div class="filter-body">
+              <div class="price-range-labels">
+                <span>₹0</span>
+                <span id="priceLabel" class="price-val">₹20,000</span>
+              </div>
+              <input type="range" id="priceRange" min="0" max="20000" value="20000" step="500" oninput="updatePriceLabel(this.value);applyFilters()"/>
+            </div>
+          </div>
+
+          <!-- Discount -->
+          <div class="filter-section">
+            <div class="filter-title" onclick="toggleFilter(this)">
+              DISCOUNT RANGE <i class="fa fa-chevron-up"></i>
+            </div>
+            <div class="filter-body" id="filterDiscount">
+              <label class="filter-check"><input type="checkbox" value="10" onchange="applyFilters()"/> 10% and above</label>
+              <label class="filter-check"><input type="checkbox" value="20" onchange="applyFilters()"/> 20% and above</label>
+              <label class="filter-check"><input type="checkbox" value="30" onchange="applyFilters()"/> 30% and above</label>
+              <label class="filter-check"><input type="checkbox" value="40" onchange="applyFilters()"/> 40% and above</label>
+              <label class="filter-check"><input type="checkbox" value="50" onchange="applyFilters()"/> 50% and above</label>
+              <label class="filter-check"><input type="checkbox" value="60" onchange="applyFilters()"/> 60% and above</label>
+            </div>
+          </div>
+
+          <!-- Brand -->
+          <div class="filter-section">
+            <div class="filter-title" onclick="toggleFilter(this)">
+              BRAND <i class="fa fa-chevron-up"></i>
+            </div>
+            <div class="filter-body" id="filterBrand">
+              <label class="filter-check"><input type="checkbox" value="Nike" onchange="applyFilters()"/> Nike</label>
+              <label class="filter-check"><input type="checkbox" value="Adidas" onchange="applyFilters()"/> Adidas</label>
+              <label class="filter-check"><input type="checkbox" value="H&M" onchange="applyFilters()"/> H&M</label>
+              <label class="filter-check"><input type="checkbox" value="Zara" onchange="applyFilters()"/> Zara</label>
+              <label class="filter-check"><input type="checkbox" value="Puma" onchange="applyFilters()"/> Puma</label>
+              <label class="filter-check"><input type="checkbox" value="Levi's" onchange="applyFilters()"/> Levi's</label>
+              <label class="filter-check"><input type="checkbox" value="Mango" onchange="applyFilters()"/> Mango</label>
+              <label class="filter-check"><input type="checkbox" value="Biba" onchange="applyFilters()"/> Biba</label>
+              <label class="filter-check"><input type="checkbox" value="Roadster" onchange="applyFilters()"/> Roadster</label>
+              <label class="filter-check"><input type="checkbox" value="Vero Moda" onchange="applyFilters()"/> Vero Moda</label>
+            </div>
+          </div>
+
+          <!-- Rating -->
+          <div class="filter-section">
+            <div class="filter-title" onclick="toggleFilter(this)">
+              CUSTOMER RATINGS <i class="fa fa-chevron-up"></i>
+            </div>
+            <div class="filter-body" id="filterRating">
+              <label class="filter-check"><input type="checkbox" value="4" onchange="applyFilters()"/> 4★ & above</label>
+              <label class="filter-check"><input type="checkbox" value="3" onchange="applyFilters()"/> 3★ & above</label>
+              <label class="filter-check"><input type="checkbox" value="2" onchange="applyFilters()"/> 2★ & above</label>
+            </div>
+          </div>
+
+          <!-- Colour -->
+          <div class="filter-section">
+            <div class="filter-title" onclick="toggleFilter(this)">
+              COLOUR <i class="fa fa-chevron-up"></i>
+            </div>
+            <div class="filter-body">
+              <div class="color-swatches" id="colorSwatches">
+                <div class="swatch" style="background:#111" title="Black" onclick="toggleColor('Black',this)"></div>
+                <div class="swatch" style="background:#f5f5f5;border:1px solid #ddd" title="White" onclick="toggleColor('White',this)"></div>
+                <div class="swatch" style="background:#e53935" title="Red" onclick="toggleColor('Red',this)"></div>
+                <div class="swatch" style="background:#1e88e5" title="Blue" onclick="toggleColor('Blue',this)"></div>
+                <div class="swatch" style="background:#43a047" title="Green" onclick="toggleColor('Green',this)"></div>
+                <div class="swatch" style="background:#fdd835" title="Yellow" onclick="toggleColor('Yellow',this)"></div>
+                <div class="swatch" style="background:#e91e63" title="Pink" onclick="toggleColor('Pink',this)"></div>
+                <div class="swatch" style="background:#8d6e63" title="Brown" onclick="toggleColor('Brown',this)"></div>
+                <div class="swatch" style="background:#9e9e9e" title="Grey" onclick="toggleColor('Grey',this)"></div>
+                <div class="swatch" style="background:#ff6f00" title="Orange" onclick="toggleColor('Orange',this)"></div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /filter-panel -->
+      </div><!-- /filter col -->
+
+      <!-- Products Grid -->
+      <div class="col-md-9 col-lg-10">
+
+        <!-- Sort + Count bar -->
+        <div class="sort-bar">
+          <div class="sort-count"><strong id="productCount">0</strong> Items</div>
+          <div class="sort-right">
+            <span class="sort-label">Sort by:</span>
+            <select id="sortSelect" onchange="applyFilters()" class="sort-select">
+              <option value="popular">Recommended</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="discount">Best Discount</option>
+              <option value="rating">Better Rating</option>
+              <option value="newest">New First</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="row g-3" id="productsGrid">
+          <!-- Injected by JS -->
+        </div>
+
+        <!-- No results -->
+        <div id="noResults" style="display:none" class="no-results">
+          <i class="fa fa-search"></i>
+          <h5>No products found</h5>
+          <p>Try adjusting your filters or search for something else</p>
+          <button onclick="clearAllFilters()" class="btn-view-all">Clear Filters</button>
+        </div>
+
+      </div><!-- /products col -->
+
+    </div>
+  </div>
+
+</div><!-- /page-products -->
+
+<!-- ═══════════════════════════════════════
+     PAGE: WISHLIST
+═══════════════════════════════════════ -->
+<div id="page-wishlist" class="page-section" style="display:none">
+  <div class="container-fluid px-4">
+    <div class="wishlist-header">
+      <h3>My Wishlist <span id="wishlistCount" class="wish-count"></span></h3>
+    </div>
+    <div class="row g-3" id="wishlistGrid">
+      <!-- Injected by JS -->
+    </div>
+    <div id="emptyWishlist" style="display:none" class="empty-state">
+      <i class="fa-regular fa-heart"></i>
+      <h4>Your Wishlist is Empty</h4>
+      <p>Save items you like and revisit them anytime</p>
+      <button onclick="showPage('products','All')" class="btn-view-all">Start Shopping</button>
+    </div>
+  </div>
+</div><!-- /page-wishlist -->
+
+<!-- ═══════════════════════════════════════
+     BACK TO TOP
+═══════════════════════════════════════ -->
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()">
+  <i class="fa fa-arrow-up"></i>
+</button>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════ -->
+<footer class="myntra-footer">
+  <div class="container-fluid px-4">
+    <div class="row g-5">
+      <div class="col-12 col-md-3">
+        <div class="footer-logo">myntra</div>
+        <p class="footer-tagline">India's largest online fashion platform. Shop 5 lakh+ styles from 6000+ brands.</p>
+        <div class="footer-socials">
+          <a><i class="fab fa-facebook-f"></i></a>
+          <a><i class="fab fa-instagram"></i></a>
+          <a><i class="fab fa-twitter"></i></a>
+          <a><i class="fab fa-youtube"></i></a>
+          <a><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>ONLINE SHOPPING</h6>
+        <ul>
+          <li><a onclick="showPage('products','Men')">Men</a></li>
+          <li><a onclick="showPage('products','Women')">Women</a></li>
+          <li><a onclick="showPage('products','Kids')">Kids</a></li>
+          <li><a onclick="showPage('products','Home')">Home & Living</a></li>
+          <li><a onclick="showPage('products','Beauty')">Beauty</a></li>
+          <li><a>Gift Cards</a></li>
+          <li><a>Myntra Insider</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>CUSTOMER POLICIES</h6>
+        <ul>
+          <li><a>Contact Us</a></li>
+          <li><a>FAQ</a></li>
+          <li><a>T&C</a></li>
+          <li><a>Terms of Use</a></li>
+          <li><a>Track Orders</a></li>
+          <li><a>Shipping</a></li>
+          <li><a>Cancellation</a></li>
+          <li><a>Returns</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-2">
+        <h6>EXPERIENCE MYNTRA</h6>
+        <ul>
+          <li><a>Myntra for Business</a></li>
+          <li><a>Myntra Studio</a></li>
+          <li><a>Myntra Social</a></li>
+          <li><a>Sustainability</a></li>
+          <li><a>Accessibility</a></li>
+          <li><a>Blog</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3">
+        <h6>DOWNLOAD THE APP</h6>
+        <div class="app-badges">
+          <div class="app-badge"><i class="fab fa-apple"></i><div><small>Available on</small><strong>App Store</strong></div></div>
+          <div class="app-badge"><i class="fab fa-google-play"></i><div><small>Get it on</small><strong>Google Play</strong></div></div>
+        </div>
+        <div class="newsletter">
+          <h6 style="margin-top:16px">KEEP IN TOUCH</h6>
+          <div class="newsletter-row">
+            <input type="email" placeholder="Enter your email"/>
+            <button onclick="subscribeNewsletter()">JOIN</button>
+          </div>
+        </div>
+      </div>
+    </div><!-- /row -->
+
+    <div class="footer-bottom">
+      <p>© 2024 www.myntra.com. All rights reserved.</p>
+      <div class="payment-methods">
+        <span class="pay-tag">VISA</span>
+        <span class="pay-tag">MC</span>
+        <span class="pay-tag">UPI</span>
+        <span class="pay-tag">COD</span>
+        <span class="pay-tag">EMI</span>
+        <span class="pay-tag">AMEX</span>
+        <span class="pay-tag">PayPal</span>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
